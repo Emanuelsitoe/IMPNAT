@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMPNAT - Cursos Técnicos Médios</title>
+    <!-- Fonte Inter (Para um visual moderno) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Ícones de Redes Sociais (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="navbar">
+            <div class="logo-container">
+                <!-- Placeholder para o Logo da IMPNAT -->
+                <img src="https://placehold.co/40x40/FFD700/000033?text=IM" alt="Logo IMPNAT" class="logo-img">
+                <span class="institute-name">IMPNAT</span>
+            </div>
+
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#cursos">Cursos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <div class="menu-toggle" id="menuToggle">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SEÇÃO HERO (INÍCIO) -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1 class="hero-title">IMPNAT: O Próximo Nível da Formação Técnica</h1>
+            <p class="hero-subtitle">Estudante: A razão da nossa existência!</p>
+            <!-- Botão de Ação que rola para os cursos -->
+            <a href="#cursos" class="btn-pre-inscription">EXPLORAR CURSOS</a>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DE PRÉ-INSCRIÇÃO (DESTAQUE) -->
+    <section class="pre-inscription-section">
+        <h2>Inscrições Abertas 2025!</h2>
+        <a href="mailto:impnat@gmail.com?subject=Pedido de Pré-Inscrição - [Seu Nome]" class="btn-pre-inscription">
+            PRÉ-INSCRIÇÃO VIA EMAIL
+        </a>
+    </section>
+
+    <!-- SEÇÃO SOBRE -->
+    <section id="sobre">
+        <h2 class="section-heading">Quem Somos</h2>
+        <p class="about-text">
+            O teu futuro profissional começa aqui! Oferecemos cursos técnicos de 1 mês a 3 anos com formação prática, focada nas necessidades reais do mercado de trabalho em Moçambique. Nosso compromisso é formar profissionais qualificados, prontos para atuar como técnicos autônomos ou em grandes indústrias. Investimos em equipamentos de alta qualidade e formadores altamente qualificados para garantir o seu sucesso.
+        </p>
+    </section>
+
+    <!-- SEÇÃO CURSOS (CARDS DINÂMICOS) -->
+    <section id="cursos">
+        <h2 class="section-heading">Nossos Cursos Técnicos</h2>
+        
+        <div class="course-grid">
+            
+            <!-- CURSO 1: Electricidade (Baseado na imagem 'cursos impnat.jpg') -->
+            <div class="course-card">
+                <div class="card-header">
+                    Curso de Eletricidade Instaladora
+                </div>
+                <div class="card-body">
+                    <p>Torne-se um profissional qualificado em sistemas elétricos industriais. O curso oferece competências práticas e teóricas para atuar em fábricas, centrais energéticas ou como técnico autónomo.</p>
+                    <ul class="card-details">
+                        <li><i class="fas fa-bolt card-icon"></i> Instalação e manutenção de quadros elétricos.</li>
+                        <li><i class="fas fa-book-open card-icon"></i> Leitura e interpretação de esquemas elétricos.</li>
+                        <li><i class="fas fa-shield-alt card-icon"></i> Normas de segurança e prevenção de riscos.</li>
+                        <li><i class="fas fa-code-branch card-icon"></i> Automação básica (controle de circuitos e sensores).</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- CURSO 2: Placeholder para Manutenção Industrial -->
+            <div class="course-card">
+                <div class="card-header">
+                    Manutenção Industrial e Mecânica
+                </div>
+                <div class="card-body">
+                    <p>Foque na reparação e manutenção de máquinas e equipamentos industriais pesados. Essencial para quem busca estabilidade em grandes complexos fabris.</p>
+                    <ul class="card-details">
+                        <li><i class="fas fa-cogs card-icon"></i> Diagnóstico e reparação de falhas mecânicas.</li>
+                        <li><i class="fas fa-tools card-icon"></i> Soldadura e técnicas de união de materiais.</li>
+                        <li><i class="fas fa-wrench card-icon"></i> Manutenção preventiva e corretiva de sistemas hidráulicos.</li>
+                        <li><i class="fas fa-drafting-compass card-icon"></i> Desenho técnico aplicado à indústria.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- CURSO 3: Placeholder para IT e Redes -->
+            <div class="course-card">
+                <div class="card-header">
+                    Tecnologia de Informação e Redes
+                </div>
+                <div class="card-body">
+                    <p>Domine a infraestrutura de redes e sistemas de computadores. Curso de alta demanda no mercado moderno.</p>
+                    <ul class="card-details">
+                        <li><i class="fas fa-network-wired card-icon"></i> Instalação e configuração de redes LAN/WAN.</li>
+                        <li><i class="fas fa-database card-icon"></i> Gestão e segurança de bases de dados.</li>
+                        <li><i class="fas fa-lock card-icon"></i> Fundamentos de cibersegurança e proteção de dados.</li>
+                        <li><i class="fas fa-laptop-code card-icon"></i> Programação básica para automação de tarefas.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- CURSO 4: Placeholder para Gestão/Contabilidade -->
+            <div class="course-card">
+                <div class="card-header">
+                    Técnico de Gestão e Contabilidade
+                </div>
+                <div class="card-body">
+                    <p>Prepare-se para atuar na administração financeira e operacional de empresas, desde PMEs a grandes corporações.</p>
+                    <ul class="card-details">
+                        <li><i class="fas fa-chart-line card-icon"></i> Análise de balanços e demonstrações financeiras.</li>
+                        <li><i class="fas fa-file-invoice-dollar card-icon"></i> Elaboração de orçamentos e planeamento financeiro.</li>
+                        <li><i class="fas fa-users card-icon"></i> Gestão de Recursos Humanos e equipas.</li>
+                        <li><i class="fas fa-book card-icon"></i> Contabilidade informatizada e fiscalidade.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CONTACTO -->
+    <section id="contacto">
+        <h2 class="section-heading">Entre em Contacto</h2>
+        
+        <div class="contact-content">
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt contact-icon"></i>
+                <span>Rua Joao Albasini #123, Maputo, Mozambique</span>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-phone contact-icon"></i>
+                <a href="tel:+258875161111">87 516 1111 / +258 87 516 1111</a>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-envelope contact-icon"></i>
+                <a href="mailto:impnat@gmail.com">impnat@gmail.com</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="footer-grid">
+            
+            <div class="footer-column">
+                <h4>IMPNAT</h4>
+                <p style="font-size: 0.9rem; color: rgba(255, 255, 255, 0.8);">O teu futuro profissional começa aqui. Formação prática de excelência em Moçambique.</p>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#cursos">Cursos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Cursos em Destaque</h4>
+                <ul>
+                    <li><a href="#cursos">Electricidade</a></li>
+                    <li><a href="#cursos">Manutenção Industrial</a></li>
+                    <li><a href="#cursos">IT e Redes</a></li>
+                    <li><a href="#cursos">Gestão e Contabilidade</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Siga-nos</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+        </div>
+        <div class="footer-bottom">
+            &copy; 2024 IMPNAT - Todos os direitos reservados. Design por [Nome da Companhia].
+        </div>
+    </footer>
+
+    <!-- JavaScript para o Menu Hamburger -->
+   <script src="js/index.js"></script>
+</body>
+</html>
