@@ -1,6 +1,497 @@
-*{
-    border: 0;
-    margin: 0;
+:root {
+            --color-primary: #FFD700; /* Amarelo Dourado (da imagem 'impnatt.jpg') */
+            --color-secondary: #000033; /* Azul Marinho Escuro/Quase Preto */
+            --color-background: #ffffff;
+            --color-text-dark: #111111;
+            --color-text-light: #f4f4f4;
+            --color-accent: #dc3545; /* Um toque de vermelho para destaque/botões */
+            --font-main: 'Inter', sans-serif;
+        }
 
-}
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
 
+        body {
+            font-family: var(--font-main);
+            background-color: var(--color-background);
+            color: var(--color-text-dark);
+            line-height: 1.6;
+        }
+
+        /* ------------------------- 1. CABEÇALHO (HEADER) E NAVEGAÇÃO ------------------------- */
+        .header {
+            background-color: var(--color-background);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .institute-name {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--color-secondary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--color-text-dark);
+            font-weight: 600;
+            padding: 5px 0;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--color-primary);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background-color: var(--color-primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Menu Hamburger */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+        }
+
+        .menu-toggle .bar {
+            width: 25px;
+            height: 3px;
+            background-color: var(--color-secondary);
+            transition: all 0.3s ease;
+        }
+        
+        /* ------------------------- 2. HERO SECTION (COM BACKGROUND) ------------------------- */
+        .hero {
+            background-image: url('https://placehold.co/1200x500/000033/FFD700?text=2025+INSCRI%C3%87%C3%95ES+ABERTAS'); /* Placeholder replicando o visual de impnatt.jpg */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 450px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--color-text-light);
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4); /* Overlay escuro */
+            z-index: 1;
+        }
+
+        .hero-content {
+            z-index: 2;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            animation: fadeInDown 1s ease-out;
+        }
+        
+        .hero-subtitle {
+             font-size: 1.5rem;
+             font-weight: 600;
+             margin-bottom: 30px;
+             color: var(--color-primary);
+             animation: fadeInUp 1s ease-out 0.3s forwards;
+             opacity: 0;
+        }
+
+        /* ------------------------- 3. BOTÃO DE PRÉ-INSCRIÇÃO (DESTAQUE) ------------------------- */
+        .pre-inscription-section {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: var(--color-secondary);
+            color: var(--color-text-light);
+        }
+        
+        .pre-inscription-section h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--color-primary);
+        }
+
+        .btn-pre-inscription {
+            display: inline-block;
+            padding: 15px 35px;
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+            transition: all 0.3s ease-in-out;
+        }
+
+        .btn-pre-inscription:hover {
+            background-color: #f7a500;
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 6px 20px rgba(255, 215, 0, 0.6);
+        }
+
+        /* ------------------------- 4. SEÇÃO SOBRE ------------------------- */
+        #sobre {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .section-heading {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--color-secondary);
+            margin-bottom: 10px;
+            position: relative;
+        }
+
+        .section-heading::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: var(--color-primary);
+            margin: 10px auto 30px;
+            border-radius: 2px;
+        }
+
+        .about-text {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            color: var(--color-text-dark);
+            line-height: 1.8;
+        }
+
+        /* ------------------------- 5. SEÇÃO CURSOS (CARDS) ------------------------- */
+        #cursos {
+            padding: 80px 20px;
+            background-color: var(--color-light-bg);
+            text-align: center;
+        }
+
+        .course-grid {
+            max-width: 1200px;
+            margin: 40px auto 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .course-card {
+            background-color: var(--color-background);
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            text-align: left;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: default;
+            opacity: 0;
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        
+        /* Atraso para animação sequencial dos cards */
+        .course-card:nth-child(2) { animation-delay: 0.2s; }
+        .course-card:nth-child(3) { animation-delay: 0.4s; }
+        .course-card:nth-child(4) { animation-delay: 0.6s; }
+
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-header {
+            background-color: var(--color-secondary);
+            color: var(--color-text-light);
+            padding: 20px;
+            font-size: 1.4rem;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .card-body p {
+            font-size: 0.95rem;
+            color: var(--color-text-dark);
+            margin-bottom: 15px;
+        }
+
+        .card-details {
+            list-style: none;
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .card-details li {
+            padding: 5px 0;
+            border-bottom: 1px dashed #eee;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card-details li:last-child {
+            border-bottom: none;
+        }
+        
+        .card-icon {
+            color: var(--color-primary);
+            font-size: 1.1rem;
+        }
+        
+        /* ------------------------- 6. SEÇÃO CONTATO ------------------------- */
+        #contacto {
+            padding: 80px 20px;
+            background-color: var(--color-background);
+        }
+
+        .contact-content {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            text-align: center;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            justify-content: center;
+            font-size: 1.1rem;
+            color: var(--color-text-dark);
+            font-weight: 600;
+        }
+        
+        .contact-item a {
+            color: var(--color-secondary);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .contact-item a:hover {
+            color: var(--color-primary);
+        }
+
+        .contact-icon {
+            color: var(--color-primary);
+            font-size: 1.5rem;
+        }
+
+        /* ------------------------- 7. RODAPÉ (FOOTER) ------------------------- */
+        .footer {
+            background-color: var(--color-secondary);
+            color: var(--color-text-light);
+            padding: 40px 20px;
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 30px;
+        }
+
+        .footer-column h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin-bottom: 15px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul a {
+            display: block;
+            color: var(--color-text-light);
+            text-decoration: none;
+            padding: 5px 0;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        .footer-column ul a:hover {
+            color: var(--color-primary);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .social-icons a {
+            color: var(--color-text-light);
+            font-size: 1.5rem;
+            transition: color 0.3s, transform 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: var(--color-primary);
+            transform: scale(1.1);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* ------------------------- ANIMAÇÕES CSS ------------------------- */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ------------------------- MEDIA QUERIES (RESPONSIVIDADE) ------------------------- */
+        @media (max-width: 900px) {
+            .hero-title {
+                font-size: 3rem;
+            }
+            .hero-subtitle {
+                font-size: 1.3rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            /* Menu Hamburger Visível */
+            .menu-toggle {
+                display: flex;
+            }
+
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 70px; /* Abaixo do header */
+                left: 0;
+                width: 100%;
+                background-color: var(--color-background);
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                padding: 20px 0;
+                z-index: 999;
+                transition: transform 0.3s ease;
+                transform: translateY(-100%);
+            }
+
+            .nav-links.active {
+                display: flex;
+                transform: translateY(0);
+            }
+
+            .nav-links a {
+                padding: 10px 20px;
+                border-bottom: 1px solid #eee;
+                font-size: 1.1rem;
+            }
+            
+            .hero {
+                height: 350px;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .course-grid {
+                grid-template-columns: 1fr; /* Uma coluna no mobile */
+            }
+
+            .contact-item {
+                flex-direction: column;
+                gap: 5px;
+            }
+        }
+
+        /* Animação do Hamburger */
+        .menu-toggle.active .bar:nth-child(2) {
+            opacity: 0;
+        }
+
+        .menu-toggle.active .bar:nth-child(1) {
+            transform: translateY(8px) rotate(45deg);
+        }
+
+        .menu-toggle.active .bar:nth-child(3) {
+            transform: translateY(-8px) rotate(-45deg);
+        }
