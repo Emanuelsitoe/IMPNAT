@@ -16,3 +16,5 @@ document.querySelectorAll('.nav-links a').forEach(link => {
         }
     });
 });
+
+//plyr video player
